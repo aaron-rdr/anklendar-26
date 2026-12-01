@@ -8,10 +8,10 @@ import { bildPfad } from './bilder/BildNamen.js';
 export const KALENDER = {
   1: new Schaetzfrage({
     frage: "Wie viele Fotos habe ich auf meinem Handy, auf denen du drauf bist?",
-    richtig: 338,
+    richtig: 963,
     toleranz: 20,
     einheit: "Fotos",
-    aufloesung: "Genau 338 Fotos sind in deinem Personenerkennungs-Ordner."
+    aufloesung: "Genau 963 Fotos sind in deinem Personenerkennungs-Ordner."
   }),
 
   2: new RateFoto({
