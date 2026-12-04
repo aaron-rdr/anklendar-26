@@ -54,7 +54,7 @@ export const KALENDER = {
   }),
 
   7: new Schaetzfrage({
-    frage: "Wie viele Nachrichten sind insgesamt in unserem WhatsApp-Chat?",
+    frage: "Wie viele Nachrichten sind insgesamt in unserem WhatsApp-Chat? Anrufe und Medien ausgenommen.",
     richtig: 6028,
     toleranz: 500,
     einheit: "Nachrichten",
