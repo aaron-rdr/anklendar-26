@@ -54,8 +54,8 @@ export const KALENDER = {
   }),
 
   7: new Schaetzfrage({
-    frage: "Wie viele Nachrichten sind insgesamt in unserem WhatsApp-Chat?",
-    richtig: 6000,
+    frage: "Wie viele Nachrichten sind insgesamt in unserem WhatsApp-Chat? Anrufe und Medien ausgenommen.",
+    richtig: 6028,
     toleranz: 500,
     einheit: "Nachrichten",
     aufloesung: "Es sind ziemlich genau 6000 Nachrichten, Tendenz steigend natürlich."
@@ -128,11 +128,11 @@ export const KALENDER = {
   }),
 
   16: new Schaetzfrage({
-    frage: "Wie oft kommt das Wort \"quasi\" in unserem WhatsApp-Chat vor? Gerundet auf 10 reicht.",
-    richtig: 200,
-    toleranz: 20,
+    frage: "Wie oft kommt das Wort \"quasi\" in unserem WhatsApp-Chat vor?",
+    richtig: 201,
+    toleranz: 30,
     einheit: "Mal",
-    aufloesung: "Ich hab vor ein paar Wochen 196 gezählt, mittlerweile sicher etwas über 200."
+    aufloesung: "Ich hab vor ein paar Tagen 201 gezählt, mittlerweile wohl etwas mehr."
   }),
 
   17: new RateFoto({
@@ -180,11 +180,11 @@ export const KALENDER = {
   }),
 
   22: new Schaetzfrage({
-    frage: "Leer",
-    richtig: 0,
-    toleranz: 0,
-    einheit: "",
-    aufloesung: ""
+    frage: "Wie viele Anrufe (Video und Audio) wurden in unserem WhatsApp-Chat getätigt?",
+    richtig: 380,
+    toleranz: 75,
+    einheit: "Anrufe",
+    aufloesung: "Um die 380 Anrufe müssten es mittlerweile sein."
   }),
 
   23: new RateFoto({
